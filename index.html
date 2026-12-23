@@ -3,81 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio Raffi Faishal Maulana, IT Enthusiast dan System Administrator.">
-    <title>Portofolio Raffi Faishal Maulana</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%232c3d76'/%3E%3Ctext%20x='50%25'%20y='55%25'%20dominant-baseline='middle'%20text-anchor='middle'%20font-family='Arial'%20font-weight='700'%20font-size='28'%20fill='%23ffffff'%3EFM%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="style.css">
-</head>
+
+    <meta name="description"
+          content="Portfolio Raffi Faishal Maulana - IT Enthusiast dan pelajar teknologi.">
+
+    <title>Raffi Faishal Maulana | Portfolio</title>
+    </head>
+
 <body>
-    <header>
-        <h1>Portofolio Raffi Faishal Maulana</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#projects">Proyek</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section id="about">
-            <h2>Tentang Saya</h2>
-            <p>Halo! Saya Raffi Faishal Maulana, Saya adalah pribadi yang memiliki rasa ingin tahu tinggi, berorientasi pada pengembangan diri, dan selalu berusaha memberikan hasil terbaik dalam setiap proses yang saya jalani.
-               Bagi saya, setiap tantangan merupakan kesempatan untuk belajar dan berkembang. Saya percaya bahwa keberhasilan tidak hanya ditentukan oleh kemampuan, tetapi juga oleh konsistensi, kedisiplinan, dan kemauan untuk terus mencoba.</p>
-        </section>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="nav-container">
 
-        <section id="projects">
-            <h2>Proyek</h2>
-            <ul>
-                <li>Proyek 1: Personal Portofolio Website</li>
-                <li>Proyek 2: Aplikasi Manajemen Server</li>
-                <li>Proyek 3: Otomatisasi Backup Data</li>
-            </ul>
-        </section>
+            <a href="#home" class="brand">
+                <span class="brand-mark">RF</span>
+                <span>Raffi Faishal Maulana</span>
+            </a>
 
-        <section id="contact">
-            <h2>Kontak</h2>
-            <p>Email: raffifaishalmaulana@gmail.com</p>
-        </section>
-    </main>
-</body>
-</html>
-<!-- HEADER STICKY -->
-    <header class="head">
-        <div class="hero">
-            <div class="htagline">
-                <h1>Raffi Faishal Maulana</h1>
-                <p>IT Enthusiast &amp; System Administrator</p>
-            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="nav-contact">Contact ↗️</a>
+            </nav>
+
         </div>
-
-        <!-- Tombol Hamburger CSS-Only (muncul di layar HP) -->
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
-        <label for="menu-toggle" class="hamburger">
-            <span class="sr-only">Buka menu navigasi</span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>   
-        </label>
-
-        <nav class="nav" aria-label="Navigasi Utama">
-            <ul>
-                <li><a href="#About" class="btn">About</a></li>
-                <li><a href="#Skills" class="btn">Skills</a></li>
-                <li><a href="#Projects" class="btn">Projects</a></li>
-                <li><a href="#Contact" class="btn">Contact</a></li>
-                <li><a href="#Social-media" class="btn">Social Media</a></li>
-                
-            </ul>
-        </nav>
     </header>
 
-    <!-- BANNER FOTO & QUOTE (Dipisah dari header agar header bisa sticky) -->
-    <div class="imgh">
-        <blockquote>
-            <img src="img/hero.webp" alt="Foto profil Raffi Faishal Maulana" height="150" width="150">
-            <p>"Falling Down 1000 Times, But Never Give Up!"</p>
-            <cite>- Raffi Faishal Maulana</cite>
-        </blockquote>
-    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-content">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to Learning & Collaboration
+                </div>
