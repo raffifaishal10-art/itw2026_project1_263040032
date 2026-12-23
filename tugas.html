@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fildzhan-Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header & Nav -->
+    <header>
+      <nav class="navbar">
+        <a href="#Hero" class="nav-logo">Fildzhan</a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger" aria-label="Buka menu navigasi">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#Hero" class="nav-link">Home</a></li>
+          <li><a href="#About" class="nav-link">About</a></li>
+          <li><a href="#Skills" class="nav-link">Skills</a></li>
+          <li><a href="#Projects" class="nav-link">Projects</a></li>
+          <li><a href="#Contacts" class="nav-link">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Hero -->
+      <section id="Hero" class="Hero" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <h1 id="hero-heading">Hi, I'm Fildzhan</h1>
+          <p>An undergraduate from University Pasundan majoring in Informatics Engineering, offering you the experience to collaborate with me</p>
+          <div class="hero-actions">
+            <a href="#Projects" class="btn-primary">My Projects</a>
+            <a href="#Contacts" class="btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <!-- Foto pada Hero -->
+        <figure class="hero-media">
+          <img src="img/profile-fildzhan.webp" alt="Foto profil Fildzhan" width="380" height="380" loading="eager" />
+        </figure>
+      </section>
+
+      <!-- About Section -->
+      <section id="About" class="about-section" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+
+        <div class="about-list">
+          <article class="about-card">
+            <h3>Me</h3>
+            <p>I am a model and an undergraduate Informatics Engineering student at Universitas Pasundan, blending creativity with technical expertise</p>
+            <p>Hailing from North Jakarta, I am passionate about Data Science, technology, and constantly pushing myself to explore new opportunities in both fields</p>
+          </article>
+
+          <article class="about-card">
+            <h3>What I'm Into</h3>
+            <p>I love diving into quantitative analysis combining mathematics, data, and code to uncover market patterns and build smart, data-driven financial strategies</p>
+            <p>When I'm not building for the web, you'll probably find me creating games from scratch bringing ideas to life through code using Python and C++</p>
+          </article>
+
+          <article class="about-card">
+            <h3>Goal</h3>
+            <p>My goal is to continuously develop my skills in the field of Data Science [Quant Analyst], create impactful work, and pursue a career in the stock market or Modelling industry</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="Skills" class="skills-section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="skills-title">Skills</h2>
+
+        <ul class="skills-list">
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/skillc++.webp" alt="Gambar bahasa pemrograman C++" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">C++</h3>
+                <p class="skill-description">Backed by a solid grasp of Object-Oriented Programming (OOP), data structures, and algorithms, I focus on writing clean, efficient logic to solve complex problems</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/skillpython.webp" alt="Gambar bahasa pemrograman Python" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">Python</h3>
+                <p class="skill-description">Skilled in writing clean, maintainable, and readable code for task automation, foundational backend development, and efficient data processing</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/skilljavascript.png" alt="Gambar bahasa pemrograman JavaScript" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">JavaScript</h3>
+                <p class="skill-description">Capable of building dynamic, responsive, and interactive web interfaces that deliver a seamless and engaging user experience</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/skillcss.png" alt="Gambar bahasa pemrograman CSS" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">CSS</h3>
+                <p class="skill-description">Proficient in crafting clean, responsive web layouts using Flexbox, CSS Grid, and modern styling techniques to ensure seamless visuals across all devices</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/skillpostgresql.webp" alt="Gambar Postgresql" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">Postgresql</h3>
+                <p class="skill-description">I design clean relational database schemas, write sharp SQL queries, and keep data operations structured, organized, and easy to manage</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="skill-item">
+            <article class="skill-card">
+              <figure class="skill-media">
+                <img src="img/SkillTrader.webp" alt="Sertifikat Elite Trader dari platform Fundednext" class="skill-image" loading="lazy" />
+              </figure>
+              <div class="skill-content">
+                <h3 class="skill-name">Elite Trader</h3>
+                <p class="skill-description">Skilled in analyzing financial performance and managing capital effectively within funded accounts on the FundedNext platform</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="Projects" class="projects-section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="projects-title">Projects Saya</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/wpu.jpg" alt="Tugas" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">WPU course</h3>
+              <p class="project-description">Melakukan dan mengerjakan tugas tugas kuliah dan latihan dasar mengenai pemrograman web</p>
+              <div class="project-tags">
+                <span>Html</span>
+                <span>Css</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Kazadynamic/itw2026_263040009" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode (GitHub)</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/Misi Bersih Kota Kembang.webp" alt="Preview Misi Bersih Kota Kembangs" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">Misi bersih kota kembang</h3>
+              <p class="project-description"></p>
+              <div class="project-tags">
+                <span>Sratch</span>
+              </div>
+              <div class="project-links">
+                <a href="https://scratch.mit.edu/projects/1445906514/" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/project-web.webp" alt="Preview Website Portofolio" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">Web klien</h3>
+              <p class="project-description">.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode</a>
+                <a href="#Hero" class="btn-project-outline">Kunjungi Web</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/project-web.webp" alt="Preview Website Portofolio" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">Web klien</h3>
+              <p class="project-description">.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode</a>
+                <a href="#Hero" class="btn-project-outline">Kunjungi Web</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/project-web.webp" alt="Preview Website Portofolio" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">Web klien</h3>
+              <p class="project-description">.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode</a>
+                <a href="#Hero" class="btn-project-outline">Kunjungi Web</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="img/project-web.webp" alt="Preview Website Portofolio" class="project-image" loading="lazy" />
+            </figure>
+            <div class="project-content">
+              <h3 class="project-name">Web klien</h3>
+              <p class="project-description">.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode</a>
+                <a href="#Hero" class="btn-project-outline">Kunjungi Web</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contacts Section -->
+      <section id="Contacts" class="contacts-section" aria-labelledby="contacts-heading">
+        <h2 id="contacts-heading" class="contacts-title">Get in Touch</h2>
+        <p class="contacts-subtitle">Open to collaborating on web projects, discussing Data Science, or exploring new opportunities. Feel free to reach out I'd be glad to connect.</p>
+
+        <div class="contacts-container">
+          <!-- Contact Information & Social Media -->
+          <article class="contact-card contacts-info">
+            <h3>Contact Information</h3>
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-label">Email</span>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=leocatofficial190@gmail.com&su=Portfolio%20Inquiry&body=Hi%20Fildzhan%2C%0A%0AI%20am%20interested%20in%20collaborating%20with%20you."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  leocatofficial190@gmail.com
+                </a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">WhatsApp</span>
+                <a href="https://wa.me/6281313540675" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+                    <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+                  </svg>
+                  +62 813-1354-0675
+                </a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Location</span>
+                <p class="contact-text">
+                  <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  North Jakarta, Indonesia
+                </p>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Kazadynamic" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0c-2.4-1.6-3.5-1.3-3.5-1.3a4.2 4.2 0 0 0-.1 3.2 4.6 4.6 0 0 0-1.3 3.2c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2v3.5"
+                    />
+                  </svg>
+                  github.com/Kazadynamic
+                </a>
+              </li>
+              <li class="contact-item">
+                <span class="contact-label">Instagram</span>
+                <a href="https://instagram.com/kyykaza" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                  @kyykaza
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Contact Form -->
+          <article class="contact-card contacts-form-wrapper">
+            <h3>Send a Message</h3>
+            <form action="mailto:leocatofficial190@gmail.com?subject=Portfolio%20Inquiry" method="POST" enctype="text/plain" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="Name" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="Email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="Subject" placeholder="e.g., Project Collaboration" />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="Message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2026 Fildzhan. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

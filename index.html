@@ -1,26 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio | Raffi Faishal Maulana</title>
-  <meta name="description" content="Portofolio Raffi Faishal Maulana, mahasiswa Universitas Pasundan yang belajar web development. Lihat proyek, keahlian, dan kontak saya.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Raffi Faishal Maulana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-<body>
-     <header>
-    <nav aria-label="Navigasi utama">
-      <a href="#top">RF</a>
-      <a href="#top">Raffi Faishal Maulana</a>
-      <ul>
-        <li><a href="#tentang">Tentang</a></li>
-        <li><a href="#proyek">Proyek</a></li>
-        <li><a href="#keahlian">Keahlian</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-      </ul>
-    </nav>
+  <body>
+    <!-- Header & Nav -->
+    <header>
+      <nav class="navbar">
+        <a href="#Hero" class="nav-logo">Raffi FM</a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger" aria-label="Buka menu navigasi">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#Hero" class="nav-link">Home</a></li>
+          <li><a href="#About" class="nav-link">About</a></li>
+          <li><a href="#Skills" class="nav-link">Skills</a></li>
+          <li><a href="#Projects" class="nav-link">Projects</a></li>
+          <li><a href="#Contacts" class="nav-link">Contacts</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Main -->
+    <main>
+      <!-- Hero -->
+      <section id="Hero" class="Hero" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <h1 id="hero-heading">Hi, I'm Raffi FM</h1>
+          <p>A passionate informatics engineering student with a keen interest in web development and programming.</p>
+          <div class="hero-actions">
+            <a href="#Projects" class="btn-primary">My Projects</a>
+            <a href="#Contacts" class="btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <!-- Foto pada Hero -->
+         <figure class="hero-media">
+          <img src="images/profile.jpg.jpeg" alt="Foto profil Raffi FM" width="380" height="380" loading="eager"  />
+        </figure>
+      </section>
+
+      <!-- About Section -->
+      <section id="About" class="about-section" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+
+        <div class="about-list">
+          <article class="about-card">
+            <h3>Me</h3>
+            <p>Saya adalah pribadi yang memiliki rasa ingin tahu tinggi, berorientasi pada pengembangan diri, dan selalu berusaha memberikan hasil terbaik dalam setiap proses yang saya jalani.
+             Bagi saya, setiap tantangan merupakan kesempatan untuk belajar dan berkembang. Saya percaya bahwa keberhasilan tidak hanya ditentukan oleh kemampuan, tetapi juga oleh konsistensi, kedisiplinan, dan kemauan untuk terus mencoba.</p>
+          </article>
+
+          <article class="about-card">
+            <h3>Yang Saya Tertarik</h3>
+            <p>Tertarik mempelajari perkembangan teknologi, komputer, perangkat keras, dan perangkat lunak.</p>
+            <p>Memiliki ketertarikan dalam membuat dan mengembangkan website menggunakan HTML, CSS, dan JavaScript.</p>
+          </article>
+
+          <article class="about-card">
+            <h3>Goal</h3>
+            <p>My goal Selalu mengikuti perkembangan teknologi serta meningkatkan kemampuan melalui pembelajaran dan pengalaman.</p>
+          </article>
+        </div>
+      </section>
