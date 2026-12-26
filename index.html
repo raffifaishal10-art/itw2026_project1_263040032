@@ -1,158 +1,236 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Raffi Faishal Maulana</title>
-    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Raffi Faishal Maulana - Mahasiswa Teknik Informatika">
+    <title>Portfolio | Raffi Faishal Maulana</title>
 
-    <div class="kotak">
-    <h2>Halo!</h2>   
-    <p>Selamat datang di portofolio saya!</p>
-    <img src="images/profile1.jpg.jpeg" alt="Foto profil Raffi FM" width="280" height="280" loading="eager"  />
-   </div>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Header & Nav -->
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; background: #f5f8ff; color: #172554; }
+        a { text-decoration: none; color: inherit; }
+
+        header {
+            position: fixed; top: 0; width: 100%; background: rgba(255,255,255,.95);
+            backdrop-filter: blur(12px); padding: 18px 8%; display: flex;
+            justify-content: space-between; align-items: center; z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,.05);
+        }
+        .logo { font-size: 23px; font-weight: 800; color: #1d4ed8; }
+        .logo span { color: #172554; }
+        nav { display: flex; gap: 28px; }
+        nav a { font-size: 14px; font-weight: 500; transition: .3s; }
+        nav a:hover { color: #2563eb; }
+
+        .hero {
+            min-height: 100vh; display: flex; align-items: center; justify-content: space-between;
+            padding: 120px 10% 70px; gap: 50px;
+            background: radial-gradient(circle at 85% 25%, #dbeafe, transparent 35%), #f5f8ff;
+        }
+        .hero-text { max-width: 650px; }
+        .hero-text h4 { color: #2563eb; font-size: 17px; margin-bottom: 15px; }
+        .hero-text h1 { font-size: clamp(36px, 5vw, 58px); line-height: 1.2; margin-bottom: 20px; color: #172554; }
+        .hero-text h1 span { color: #2563eb; }
+        .hero-text p { color: #64748b; line-height: 1.9; font-size: 15px; margin-bottom: 30px; }
+        .btn { display: inline-block; padding: 13px 25px; background: #2563eb; color: white; border-radius: 9px; font-weight: 600; transition: .3s; }
+        .btn:hover { background: #1e40af; transform: translateY(-3px); }
+        .btn-outline { background: transparent; border: 2px solid #2563eb; color: #2563eb; margin-left: 10px; }
+        .btn-outline:hover { color: white; }
+
+        .profile {
+          width: 300px;
+          height: 300px;
+          min-width: 300px;
+          border-radius: 50%;
+          overflow: hidden;
+          background: none;
+          border: 10px solid white;
+          box-shadow: 0 20px 50px rgba(37,99,235,.25);
+          display: block;
+      }
+        .profile img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+          object-position: center;
+          border-radius: 50%;
+       }
+        
+        .profile h2 { font-size: 85px; color: white; font-weight: 800; }
+
+        section { padding: 90px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 34px; color: #172554; }
+        .section-title span { color: #2563eb; }
+        .section-title p { color: #64748b; margin-top: 10px; }
+
+        .about { background: white; }
+        .about-content { max-width: 850px; margin: auto; text-align: center; }
+        .about-content p { color: #64748b; line-height: 2; font-size: 15px; }
+
+        .skills { background: #f5f8ff; }
+        .skill-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .skill-card {
+            background: white; padding: 30px 20px; border-radius: 15px; text-align: center;
+            box-shadow: 0 5px 25px rgba(0,0,0,.04); transition: .3s;
+        }
+        .skill-card:hover { transform: translateY(-8px); box-shadow: 0 10px 30px rgba(37,99,235,.12); }
+        .skill-card .icon { font-size: 40px; margin-bottom: 15px; }
+        .skill-card h3 { margin-bottom: 10px; font-size: 17px; }
+        .skill-card p { font-size: 13px; color: #64748b; line-height: 1.7; }
+
+        .projects { background: white; }
+        .project-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .project-card { background: #f5f8ff; border-radius: 15px; overflow: hidden; transition: .3s; }
+        .project-card:hover { transform: translateY(-7px); }
+        .project-image {
+            height: 160px; background: linear-gradient(135deg, #1e40af, #60a5fa);
+            display: flex; justify-content: center; align-items: center; color: white; font-size: 50px;
+        }
+        .project-info { padding: 22px; }
+        .project-info h3 { margin-bottom: 10px; font-size: 17px; }
+        .project-info p { color: #64748b; font-size: 13px; line-height: 1.8; }
+
+        .goals { background: #eff6ff; }
+        .goal-content {
+            max-width: 800px; text-align: center; margin: auto; background: white;
+            padding: 40px; border-radius: 18px; box-shadow: 0 5px 25px rgba(0,0,0,.04);
+        }
+        .goal-content p { color: #64748b; line-height: 2; }
+
+        .contact { background: white; text-align: center; }
+        .contact p { color: #64748b; margin-bottom: 25px; }
+        .contact-info { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .contact-info a { background: #eff6ff; padding: 13px 22px; border-radius: 9px; color: #1d4ed8; font-weight: 600; font-size: 14px; }
+
+        footer { background: #172554; color: white; text-align: center; padding: 25px; font-size: 13px; }
+
+        @media (max-width: 850px) {
+            .hero { flex-direction: column-reverse; text-align: center; }
+            .profile { width: 230px; height: 230px; min-width: 230px; }
+            .profile h2 { font-size: 65px; }
+            .skill-container, .project-container { grid-template-columns: repeat(2, 1fr); }
+            nav { gap: 12px; }
+        }
+        @media (max-width: 600px) {
+            header { padding: 15px 5%; flex-direction: column; gap: 12px; }
+            nav { gap: 13px; flex-wrap: wrap; justify-content: center; }
+            nav a { font-size: 11px; }
+            .hero { padding: 160px 6% 60px; }
+            .hero-text h1 { font-size: 35px; }
+            section { padding: 70px 6%; }
+            .skill-container, .project-container { grid-template-columns: 1fr; }
+            .btn { padding: 11px 17px; font-size: 13px; }
+        }
+    </style>
+</head>
+
+<body>
     <header>
-      <nav class="navbar">
-        <a href="#Hero" class="nav-logo">Raffi Faishal Maulana</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-        <label for="menu-toggle" class="hamburger" aria-label="Buka menu navigasi">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </label>
-        <ul class="nav-menu" id="nav-menu">
-          <li><a href="#Hero" class="nav-link">Home</a></li>
-          <li><a href="#About" class="nav-link">About</a></li>
-          <li><a href="#Skills" class="nav-link">Skills</a></li>
-          <li><a href="#Projects" class="nav-link">Projects</a></li>
-          <li><a href="#Contacts" class="nav-link">Contacts</a></li>
-        </ul>
-      </nav>
+        <div class="logo">
+            <img src="images/profile1.jpg.jpeg" alt="Foto profil Raffi FM" width="40" height="40" style="border-radius: 50%; margin-right: 10px;">
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#goals">Goals</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-    <!-- Main -->
-    <main>
-      <!-- Hero -->
-      <section id="Hero" class="Hero" aria-labelledby="hero-heading">
-        <div class="hero-content">
-          <h1 id="hero-heading">Hallo Saya Raffi Faishal Maulana</h1>
-          <p>Saya adalah seorang mahasiswa universitas pasundan, prodi teknik informatika yang memiliki ketertarikan tinggi terhadap dunia it pengembangan web dan pemrograman.</p>
-          <div class="hero-actions">
-            <a href="#Projects" class="btn-primary">My Projects</a>
-            <a href="#Contacts" class="btn-secondary">Contact Me</a>
-          </div>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h4>HELLO FRIENDS, WELCOME TO MY PORTFOLIO</h4>
+            <h1>I'm <span>Raffi Faishal Maulana</span></h1>
+            <p>
+                Saya adalah mahasiswa Teknik Informatika yang memiliki ketertarikan
+                dalam dunia teknologi, pengembangan website, jaringan komputer,
+                dan desain digital. Saya terus belajar dan mengembangkan kemampuan
+                untuk menjadi pribadi yang lebih baik, Saya juga berasal dari lulusan SMK Negri 2 BALEENDAH Jurusan Teknik Komputer jaringan dan telekomunikasi.
+            </p>
+            <a href="#projects" class="btn">Lihat Proyek</a>
+            <a href="#about" class="btn btn-outline">Tentang Saya</a>
         </div>
-        <!-- Foto pada Hero -->
-         <figure class="hero-media">
-          <img src="images/profile.jpg.jpeg" alt="Foto profil Raffi FM" width="380" height="380" loading="eager"  />
-        </figure>
-      </section>
-
-      <!-- About Section -->
-      <section id="About" class="about-section" aria-labelledby="about-heading">
-        <h2 id="about-heading">About Me</h2>
-
-        <div class="about-list">
-          <article class="about-card">
-            <h3>Me</h3>
-            <p>Saya adalah pribadi yang memiliki rasa ingin tahu tinggi, berorientasi pada pengembangan diri, dan selalu berusaha memberikan hasil terbaik dalam setiap proses yang saya jalani.
-             Bagi saya, setiap tantangan merupakan kesempatan untuk belajar dan berkembang. Saya percaya bahwa keberhasilan tidak hanya ditentukan oleh kemampuan, tetapi juga oleh konsistensi, kedisiplinan, dan kemauan untuk terus mencoba.</p>
-          </article>
-
-          <article class="about-card">
-            <h3>Yang Saya Tertarik</h3>
-            <p>Tertarik mempelajari perkembangan teknologi, komputer, perangkat keras, dan perangkat lunak.</p>
-            <p>Memiliki ketertarikan dalam membuat dan mengembangkan website menggunakan HTML, CSS, dan JavaScript.</p>
-          </article>
-
-          <article class="about-card">
-            <h3>Goal</h3>
-            <p>My goal Selalu mengikuti perkembangan teknologi serta meningkatkan kemampuan melalui pembelajaran dan pengalaman.</p>
-          </article>
+        <div class="profile">
+            <img src="images/profile.jpg.jpeg"alt=" Foto profil Raffi FM" width="230" height="230">
         </div>
+    </section>
 
-      </section>
-      <!-- Skills Section -->
-      <section id="Skills" class="skills-section" aria-labelledby="skills-heading">
-        <h2 id="skills-heading" class="skills-title">Skills</h2>
+    <section class="about" id="about">
+        <div class="section-title">
+            <h2>About <span>Me</span></h2>
+            <p>Mengenal lebih dekat tentang diri saya</p>
+        </div>
+        <div class="about-content">
+            <p>
+                Perkenalkan, nama saya <strong>Raffi Faishal Maulana</strong>.
+                Saya merupakan mahasiswa Teknik Informatika yang memiliki semangat
+                untuk mempelajari perkembangan teknologi informasi. Saya tertarik
+                mempelajari pemrograman, pembuatan website, jaringan komputer,
+                administrasi sistem, serta pengeditan video menggunakan CapCut.
+                Bagi saya, setiap proses belajar adalah kesempatan untuk menambah
+                pengalaman, meningkatkan kreativitas, dan mengembangkan kemampuan diri.
+            </p>
+        </div>
+    </section>
 
-        <ul class="skills-list">
-          <li class="skill-item">
-            <article class="skill-card">
-              <figure class="skill-media">
-                <img src="images/skill.jpg.jpeg" alt="Editor Capcut" width="280" height="280" class="skill-image" loading="lazy" />
-              </figure>
-              <div class="skill-content">
-                <h3 class="skill-name">Capcut</h3>
-                <p class="skill-description">Mampu mengedit video menggunakan CapCut dengan menambahkan efek, transisi, teks, musik, dan melakukan penyesuaian audio untuk menghasilkan video yang menarik dan kreatif.</p>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
+    <section class="skills" id="skills">
+        <div class="section-title">
+            <h2>My <span>Skills</span></h2>
+            <p>Beberapa kemampuan dan bidang yang saya pelajari</p>
+        </div>
+        <div class="skill-container">
+            <div class="skill-card"><div class="icon">🌐</div><h3>HTML</h3><p>Mempelajari struktur dan pembuatan halaman website.</p></div>
+            <div class="skill-card"><div class="icon">🎨</div><h3>CSS</h3><p>Mempelajari desain, warna, layout, dan tampilan website.</p></div>
+            <div class="skill-card"><div class="icon">💻</div><h3>JavaScript</h3><p>Mempelajari dasar pemrograman dan interaksi website.</p></div>
+            <div class="skill-card"><div class="icon">🖥️</div><h3>Computer Networking</h3><p>Mempelajari jaringan komputer dan konfigurasi jaringan.</p></div>
+            <div class="skill-card"><div class="icon">⚙️</div><h3>System Administration</h3><p>Mengenal pengelolaan sistem operasi dan server.</p></div>
+            <div class="skill-card"><div class="icon">🎬</div><h3>Video Editing</h3><p>Mengembangkan kreativitas dalam mengedit video menggunakan CapCut.</p></div>
+        </div>
+    </section>
 
-      <!-- Projects Section -->
-      <section id="Projects" class="projects-section" aria-labelledby="projects-heading">
-        <h2 id="projects-heading" class="projects-title">Projects Saya</h2>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <figure class="project-media">
-              <img src="images/project.jpg.jpeg" alt="Tugas" width="280" height="380" loading="lazy" />
-            </figure>
-            <div class="project-content">
-              <h3 class="project-name">WPU course</h3>
-              <p class="project-description">Mengerjakan Tugas Dan HTML CSS, WPU Course Project-HTML Selector Merupakan Proyek Pembelajaran Web Development Yang Berpokus Pada Pemahaman 
-                dan penerapan HTML Selector. </p>
-              <div class="project-tags">
-                <span>Html</span>
-                <span>Css</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/raffifaishal10-art/itw2026-263040032" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode (GitHub)</a>
-              </div>
+    <section class="projects" id="projects">
+        <div class="section-title">
+            <h2>My <span>Projects</span></h2>
+            <p>Beberapa karya dan latihan yang saya kerjakan</p>
+        </div>
+        <div class="project-container">
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+                <div class="project-info"><h3>Personal Portfolio</h3><p>Website portofolio pribadi yang dibuat menggunakan HTML dan CSS sebagai media untuk memperkenalkan diri.</p></div>
             </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card">
-            <figure class="project-HTML">
-              <img src="images/project2.jpg.jpeg" alt="Mengerjakan Project" width="280" height="380" loading="lazy" />
-            </figure>
-            <div class="project-content">
-              <h3 class="project-name">Coba-flexbox1.html</h3>
-              <p class="project-description">Project untuk mencoba flexbox dalam HTML dan CSS.</p>
-              <div class="project-tags">
-                <span>Html</span>
-                <span>Css</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/raffifaishal10-art/itw2026-263040032/blob/main/wpubelajarweb/13-css-advanced-layouting/coba-flexbox1-before.html" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Project</a>
-              </div>
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <div class="project-info"><h3>Network Configuration</h3><p>Latihan mempelajari konfigurasi jaringan komputer, router, server, dan perangkat jaringan.</p></div>
             </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card">
-            <figure class="project-media">
-              <img src="images/project3.jpg.jpeg" alt="Mengerjakan Project Coba-float.html" width="280" height="380" loading="lazy" />
-            </figure>
-            <div class="project-content">
-              <h3 class="project-name">Coba-Float</h3>
-              <p class="project-description">Project Coba Float Merupakan Proyek Pembelajaran Web Development Yang Berpokus Pada Pemahaman 
-                dan penerapan CSS Float.</p>
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/raffifaishal10-art/itw2026-263040032/blob/main/wpubelajarweb/12-css-basic-layouting/coba-float.html" target="_blank" rel="noopener noreferrer" class="btn-project">Lihat Kode</a>
-                <a href="#Hero" class="btn-project-outline">Kunjungi Web</a>
-              </div>
+            <div class="project-card">
+                <div class="project-image">🎬</div>
+                <div class="project-info"><h3>Video Editing</h3><p>Latihan mengembangkan kreativitas melalui proses editing video menggunakan CapCut.</p></div>
             </div>
-          </article>
+        </div>
+    </section>
+
+    <section class="goals" id="goals">
+        <div class="section-title">
+            <h2>My <span>Goals</span></h2>
+            <p>Tujuan dan harapan saya di masa depan yang akan datang adalah</p>
+        </div>
+        <div class="goal-content">
+            <p>
+                Tujuan saya adalah menjadi pribadi yang memiliki pengetahuan dan
+                kemampuan di bidang teknologi informasi. Saya ingin terus meningkatkan
+                kemampuan dalam pemrograman, pengembangan website, jaringan komputer,
+                dan administrasi sistem. Saya percaya bahwa kesuksesan membutuhkan
+                proses, konsistensi, kerja keras, dan kemauan untuk terus belajar.
+                <br><br><strong>"Learn Today, Build Tomorrow."</strong>
+            </p>
+        </div>
+    </section>
