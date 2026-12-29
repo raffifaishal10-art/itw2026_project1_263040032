@@ -28,3 +28,11 @@ portfolio/
 - **Projects** — Personal Portfolio, Network Configuration, dan Video Editing.
 - **Goals** — tujuan pengembangan diri.
 - **Contact** — tautan untuk menghubungi pemilik portofolio.
+
+## Cara Mengubah Konten
+- Ubah teks profil dan deskripsi proyek pada `portfolio.html`.
+- Ubah warna, ukuran teks, jarak, dan tata letak pada `style.css`.
+- Ganti alamat email serta tautan GitHub dan Instagram pada bagian Contact dengan akun yang benar.
+
+## Catatan
+Google Fonts memerlukan koneksi internet agar font Poppins dapat dimuat. Jika tidak tersedia, browser akan menggunakan font sans-serif pengganti.
