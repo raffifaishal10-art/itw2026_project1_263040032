@@ -65,3 +65,65 @@
             height: 160px; background: linear-gradient(135deg, #1e40af, #60a5fa);
             display: flex; justify-content: center; align-items: center; color: white; font-size: 50px;
         }
+        .project-info { padding: 22px; }
+        .project-info h3 { margin-bottom: 10px; font-size: 17px; }
+        .project-info p { color: #64748b; font-size: 13px; line-height: 1.8; }
+
+        .goals { background: #eff6ff; }
+        .goal-content {
+            max-width: 800px; text-align: center; margin: auto; background: white;
+            padding: 40px; border-radius: 18px; box-shadow: 0 5px 25px rgba(0,0,0,.04);
+        }
+        .goal-content p { color: #64748b; line-height: 2; }
+
+        .contact { background: white; text-align: center; }
+        .contact p { color: #64748b; margin-bottom: 25px; }
+        .contact-info { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .contact-info a { background: #eff6ff; padding: 13px 22px; border-radius: 9px; color: #1d4ed8; font-weight: 600; font-size: 14px; }
+
+        footer { background: #172554; color: white; text-align: center; padding: 25px; font-size: 13px; }
+
+        @media (max-width: 850px) {
+            .hero { flex-direction: column-reverse; text-align: center; }
+            .profile { width: 230px; height: 230px; min-width: 230px; }
+            .profile h2 { font-size: 65px; }
+            .skill-container, .project-container { grid-template-columns: repeat(2, 1fr); }
+            nav { gap: 12px; }
+        }
+         @media (max-width: 600px) {
+            header { padding: 15px 5%; flex-direction: column; gap: 12px; }
+            nav { gap: 13px; flex-wrap: wrap; justify-content: center; }
+            nav a { font-size: 11px; }
+            .hero { padding: 160px 6% 60px; }
+            .hero-text h1 { font-size: 35px; }
+            section { padding: 70px 6%; }
+            .skill-container, .project-container { grid-template-columns: 1fr; }
+            .btn { padding: 11px 17px; font-size: 13px; }
+        }
+
+/* Skill tambahan: Sepak Bola dan Futsal */
+.skill-card.sport-card .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #eff6ff;
+    font-size: 38px;
+}
+
+.skill-card.sport-card:hover {
+    background: linear-gradient(135deg, #ffffff, #eff6ff);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
