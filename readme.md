@@ -20,3 +20,11 @@ portfolio/
 2. Pastikan file CSS bernama `style.css`.
 3. Buka `portfolio.html` menggunakan browser seperti Chrome, Edge, Firefox, atau Safari.
 4. Website dapat langsung dijalankan tanpa instalasi tambahan.
+
+## Bagian Website
+- **Home** — pengenalan singkat.
+- **About** — profil singkat.
+- **Skills** — HTML, CSS, JavaScript, Computer Networking, System Administration, dan Video Editing.
+- **Projects** — Personal Portfolio, Network Configuration, dan Video Editing.
+- **Goals** — tujuan pengembangan diri.
+- **Contact** — tautan untuk menghubungi pemilik portofolio.
